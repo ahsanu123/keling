@@ -26,7 +26,7 @@ impl Delay {
     pub fn delay_us(&self, mut us: u32) {
         while us > 0x1fff {
             let ticks = (us & 0x1fff) * self.ticks_per_us;
-            self.delay_ticks(ticks as u32);
+            self.delay_ticks(ticks);
             us -= us & 0x1fff;
         }
     }

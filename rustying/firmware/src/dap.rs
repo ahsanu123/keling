@@ -283,7 +283,7 @@ impl swd::Swd<Context> for Swd {
         // Read ack, 1 clock for turnaround and 3 for ACK
         let ack = self.rx4() >> 1;
 
-        match swd::Ack::try_ok(ack as u8) {
+        match swd::Ack::try_ok(ack) {
             Ok(_) => trace!("    ack ok"),
             Err(e) => {
                 trace!("    ack error: {}", e);
@@ -328,7 +328,7 @@ impl swd::Swd<Context> for Swd {
         // Read ack, 1 clock for turnaround and 3 for ACK and 1 for turnaround
         trace!("SWD rx ack");
         let ack = (self.rx5() >> 1) & 0b111;
-        match swd::Ack::try_ok(ack as u8) {
+        match swd::Ack::try_ok(ack) {
             Ok(_) => trace!("    ack ok"),
             Err(e) => {
                 trace!("    ack err: {}, data: {:b}", e, ack);
@@ -552,6 +552,7 @@ impl DelayNs for Wait {
 }
 
 #[inline(always)]
+#[allow(clippy::too_many_arguments)]
 pub fn create_dap(
     version_string: &'static str,
     swdio: SwdioPin,

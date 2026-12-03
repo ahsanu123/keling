@@ -13,7 +13,7 @@ pub fn setup_pio(
     mut swdclk: Pin<Gpio11, DynFunction, PullDown>,
     mut swdio: Pin<Gpio10, DynFunction, PullDown>,
     mut swdio_dir: Pin<Gpio12, DynFunction, PullDown>,
-) -> () {
+) {
     // High speed IO
     swdio.set_drive_strength(OutputDriveStrength::TwelveMilliAmps);
     swdio.set_slew_rate(OutputSlewRate::Fast);

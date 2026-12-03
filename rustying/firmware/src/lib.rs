@@ -17,5 +17,5 @@ pub mod usb;
 
 defmt::timestamp! {"{=u64:us}", {
     Mono::now().duration_since_epoch().to_micros()
-}
+    }
 }

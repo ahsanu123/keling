@@ -114,7 +114,7 @@ pub fn setup(
     );
 
     let probe_usb = ProbeUsb::new(
-        &usb_bus,
+        usb_bus,
         #[cfg(feature = "defmt-bbq")]
         consumer,
     );
@@ -220,7 +220,7 @@ pub fn setup(
         host_status_token,
     );
 
-    Mono::start(pac.TIMER, &mut resets);
+    Mono::start(pac.TIMER, &resets);
 
     (
         led_manager,

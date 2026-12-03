@@ -232,7 +232,7 @@ impl LedManager {
         let current_vtarget = Self::current_vtarget();
         let current_host_status = Self::current_host_status();
 
-        let is_activity = match (current_vtarget, current_host_status) {
+        match (current_vtarget, current_host_status) {
             (Some(current_vtarget), None)
             | (Some(current_vtarget), Some(HostStatus::Connected(false))) => {
                 match current_vtarget {
@@ -257,9 +257,7 @@ impl LedManager {
                 self.leds.red();
                 false
             }
-        };
-
-        is_activity
+        }
     }
 
     async fn update(&mut self) {

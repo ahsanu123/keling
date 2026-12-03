@@ -17,8 +17,8 @@ pub struct ProbeUsb {
     defmt_consumer: defmt_brtt::DefmtConsumer,
 }
 
-const MANUFACTURER: &'static str = "Probe-rs development team";
-const PRODUCT: &'static str = "Rusty Probe with CMSIS-DAP v1/v2 Support";
+const MANUFACTURER: &str = "Probe-rs development team";
+const PRODUCT: &str = "Rusty Probe with CMSIS-DAP v1/v2 Support";
 
 impl ProbeUsb {
     #[inline(always)]
@@ -30,7 +30,7 @@ impl ProbeUsb {
 
         let dap_v1 = CmsisDapV1::new(64, usb_bus);
         let dap_v2 = CmsisDapV2::new(64, usb_bus);
-        let serial = SerialPort::new(&usb_bus);
+        let serial = SerialPort::new(usb_bus);
 
         let id = crate::device_signature::device_id_hex();
         info!("Device ID: {}", id);
@@ -74,11 +74,7 @@ impl ProbeUsb {
         {
             if self.device.state() == UsbDeviceState::Configured {
                 if let Ok(grant) = self.defmt_consumer.read() {
-                    let bytes_written = if let Ok(bytes_written) = self.serial.write(&grant) {
-                        bytes_written
-                    } else {
-                        0
-                    };
+                    let bytes_written = self.serial.write(&grant).unwrap_or_default();
                     grant.release(bytes_written);
                 }
             }
@@ -101,12 +97,12 @@ impl ProbeUsb {
             }
 
             // Discard data from the serial interface
-            let mut buf = [0; 64 as usize];
+            let mut buf = [0; 64];
             let _read_data = self.serial.read(&mut buf);
 
             #[cfg(feature = "usb-serial-reboot")]
             if let Ok(read_data) = _read_data {
-                if &buf[..read_data] == &0xDABAD000u32.to_be_bytes() {
+                if buf[..read_data] == 0xDABAD000u32.to_be_bytes() {
                     rp2040_hal::rom_data::reset_to_usb_boot(0, 0);
                 }
             }
