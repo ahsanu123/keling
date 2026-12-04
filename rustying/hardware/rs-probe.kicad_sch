@@ -8327,6 +8327,18 @@
 		(uuid "61183d7d-4a96-45d1-8da1-97ecbc886ea6")
 	)
 	(rectangle
+		(start 334.518 190.754)
+		(end 405.384 238.506)
+		(stroke
+			(width 0.635)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "634e8dc2-3c90-4ffd-a0e1-66bc7552a690")
+	)
+	(rectangle
 		(start 106.68 234.696)
 		(end 296.418 279.146)
 		(stroke
@@ -8375,6 +8387,19 @@
 		)
 		(uuid "a01022a0-a272-4cca-84a3-b0d1c74b9bdb")
 	)
+	(bezier
+		(pts
+			(xy 334.772 191.262) (xy 353.06 203.2) (xy 377.698 220.218) (xy 405.384 238.252)
+		)
+		(stroke
+			(width 0.635)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "d04cbbcc-cdbc-4f28-8084-7746ad4157bb")
+	)
 	(rectangle
 		(start 334.772 177.292)
 		(end 405.638 225.044)
@@ -8385,7 +8410,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "df056260-0363-4357-b50f-e87082a4617e")
+		(uuid "da5e49c4-922c-48e8-b49a-c0fa561fb845")
 	)
 	(bezier
 		(pts
@@ -8398,7 +8423,7 @@
 		(fill
 			(type none)
 		)
-		(uuid "dfef3228-aa1b-4ae0-ba37-68815a1b5991")
+		(uuid "e060d9d0-074e-4ac2-88ed-a7e383506280")
 	)
 	(text "To see the DAC vs Output voltage, \nsee math/find_resistors.m"
 		(exclude_from_sim no)
@@ -8421,6 +8446,16 @@
 		)
 		(uuid "1c60272c-0021-4a73-b640-f35ef4928e6d")
 	)
+	(text "excluded"
+		(exclude_from_sim no)
+		(at 228.6 62.484 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "31e7492e-1966-4009-bd1f-e8d21929bb95")
+	)
 	(text "excluded (our target is 3.3v only) "
 		(exclude_from_sim no)
 		(at 377.444 173.99 0)
@@ -8430,6 +8465,26 @@
 			)
 		)
 		(uuid "47e7a8c6-d43e-41b1-94e6-ddda63d722eb")
+	)
+	(text "excluded (our target is 3.3v only) "
+		(exclude_from_sim no)
+		(at 388.874 240.538 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "4bce1ac0-6f8a-4e3f-95f7-91a46bc72c51")
+	)
+	(text "excluded (our target is 3.3v only) "
+		(exclude_from_sim no)
+		(at 389.128 227.076 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "738e146b-3ffa-4b6d-bbe3-c4cd3fc41df9")
 	)
 	(text "MCU"
 		(exclude_from_sim no)
@@ -8464,15 +8519,15 @@
 		)
 		(uuid "a5974bfd-fdad-44ca-9e43-00966e664a1d")
 	)
-	(text "excluded (our target is 3.3v only) "
+	(text "excluded"
 		(exclude_from_sim no)
-		(at 389.128 227.076 0)
+		(at 228.854 49.022 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "b220c136-8651-4baa-b86d-08f65e3c2fb6")
+		(uuid "b0dc657f-16e0-41bc-8427-3ed00577fd99")
 	)
 	(text "excluded (not sure use of 5v key) "
 		(exclude_from_sim no)
@@ -10291,7 +10346,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 130.81) (xy 262.89 120.65)
+			(xy 262.89 130.81) (xy 262.89 124.46)
 		)
 		(stroke
 			(width 0)
@@ -11222,7 +11277,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 114.3) (xy 262.89 115.57)
+			(xy 262.89 114.3) (xy 262.89 119.38)
 		)
 		(stroke
 			(width 0)
@@ -17422,7 +17477,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "connectors:USB_C_Receptacle_USB4105"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4110"
 			(at 34.29 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -17629,7 +17684,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 262.89 118.11 0)
+		(at 262.89 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17639,7 +17694,7 @@
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005e8f5635")
 		(property "Reference" "C25"
-			(at 265.2268 116.9416 0)
+			(at 265.2268 120.7516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17650,7 +17705,7 @@
 			)
 		)
 		(property "Value" "2.2u"
-			(at 265.2268 119.253 0)
+			(at 265.2268 123.063 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17661,7 +17716,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 262.89 118.11 0)
+			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17672,7 +17727,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 262.89 118.11 0)
+			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17683,7 +17738,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 262.89 118.11 0)
+			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17694,7 +17749,7 @@
 			)
 		)
 		(property "Tolerance" "10V, X5R"
-			(at 262.89 118.11 0)
+			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17705,7 +17760,7 @@
 			)
 		)
 		(property "LCSC" "C77002"
-			(at 262.89 118.11 0)
+			(at 262.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19615,7 +19670,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f14e17b")
@@ -19729,7 +19784,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005f14f2fd")
@@ -21822,7 +21877,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "connectors:pad_1.5x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 39.37 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -27056,7 +27111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "connectors:pad_1.5x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 39.37 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -29706,7 +29761,7 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom no)
-		(on_board yes)
+		(on_board no)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
@@ -29734,7 +29789,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "connectors:pad_1.5x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 39.37 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -30309,7 +30364,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "connectors:pad_1.5x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 39.37 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -32095,7 +32150,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "connectors:pad_1.5x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 39.37 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -33784,7 +33839,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "connectors:pad_1.5x2.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5015_Micro_Mini"
 			(at 39.37 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -34815,7 +34870,11 @@
 	)
 	(group ""
 		(uuid "0dc1602e-06c8-4e07-ba0b-04b2393673d5")
-		(members "79d8ebda-0018-405b-99ea-117921440340" "b220c136-8651-4baa-b86d-08f65e3c2fb6")
+		(members "31e7492e-1966-4009-bd1f-e8d21929bb95" "4b264b30-a797-49d7-9b6a-8ddbe71dd131"
+			"4bce1ac0-6f8a-4e3f-95f7-91a46bc72c51" "61075b6e-3779-451c-9921-e88a4e8f1bcb"
+			"738e146b-3ffa-4b6d-bbe3-c4cd3fc41df9" "79d8ebda-0018-405b-99ea-117921440340"
+			"b0dc657f-16e0-41bc-8427-3ed00577fd99"
+		)
 	)
 	(group ""
 		(uuid "15a0848c-8187-4713-991f-865e455bf00f")
@@ -34826,16 +34885,20 @@
 		(members "0c78ec58-aa7a-49d1-be78-2a7b906420a9" "3aa0169a-9ac3-4641-8764-f93235beaa75")
 	)
 	(group ""
+		(uuid "4b264b30-a797-49d7-9b6a-8ddbe71dd131")
+		(members "634e8dc2-3c90-4ffd-a0e1-66bc7552a690" "d04cbbcc-cdbc-4f28-8084-7746ad4157bb")
+	)
+	(group ""
 		(uuid "54d40939-2475-42c9-ae28-1d2c786c095b")
 		(members "61183d7d-4a96-45d1-8da1-97ecbc886ea6" "a01022a0-a272-4cca-84a3-b0d1c74b9bdb")
 	)
 	(group ""
-		(uuid "685e3d5f-6a36-4728-8c5d-692cde45860e")
-		(members "0baee9e2-3f6b-4199-9ced-94b25fec6a9f" "9b080836-086a-4bcd-95d2-8e3170ebc2b9")
+		(uuid "61075b6e-3779-451c-9921-e88a4e8f1bcb")
+		(members "da5e49c4-922c-48e8-b49a-c0fa561fb845" "e060d9d0-074e-4ac2-88ed-a7e383506280")
 	)
 	(group ""
-		(uuid "79d8ebda-0018-405b-99ea-117921440340")
-		(members "df056260-0363-4357-b50f-e87082a4617e" "dfef3228-aa1b-4ae0-ba37-68815a1b5991")
+		(uuid "685e3d5f-6a36-4728-8c5d-692cde45860e")
+		(members "0baee9e2-3f6b-4199-9ced-94b25fec6a9f" "9b080836-086a-4bcd-95d2-8e3170ebc2b9")
 	)
 	(group ""
 		(uuid "91614312-c2b9-4cac-8510-e3535d928eb0")

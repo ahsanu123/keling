@@ -52,8 +52,8 @@
         "zones": {
           "border_display_style": 2,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 5.0,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -76,12 +76,7 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [
-        [
-          "lib_footprint_mismatch|172500000|81000000|e7d3cdad-117c-4b04-8f8b-e3b2bc618357|00000000-0000-0000-0000-000000000000",
-          ""
-        ]
-      ],
+      "drc_exclusions": [],
       "meta": {
         "version": 2
       },
@@ -219,7 +214,18 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.8,
+        1.0,
+        2.0,
+        5.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -251,6 +257,14 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.5
+        },
+        {
+          "diameter": 2.0,
+          "drill": 0.8
         }
       ],
       "zones_allow_external_fillets": false
@@ -532,7 +546,7 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.1,
+        "track_width": 0.2,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
@@ -715,7 +729,7 @@
         "uuid": "224768bc-6009-43ba-aa4a-70cbaa15b5a3"
       }
     ],
-    "used_designators": "#PWR8-14,#PWR17,#PWR22,#PWR27,#PWR30-35,#PWR38,#PWR40-41,#PWR43,#PWR45-64,#PWR66,#PWR69-70,#PWR72-75,#PWR109,C1-21,C23,C26-28,D2-6,J6,J12-14,Q1-3,R1,R8,R10,R18-20,R22-24,R26,R28-29,U3,U7,U13-16,Y1",
+    "used_designators": "#PWR8-14,#PWR17,#PWR22,#PWR27,#PWR30-35,#PWR38,#PWR40-41,#PWR43,#PWR45-64,#PWR66,#PWR69-70,#PWR72-75,#PWR109,C1-21,C23,C26-28,D2-6,J6,J12-14,Q1-3,R1,R8,R10,R18-20,R22-24,R26,R28-29,U3-4,U7,U13-16,Y1",
     "variants": []
   },
   "sheets": [
