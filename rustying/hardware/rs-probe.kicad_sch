@@ -4614,7 +4614,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:MIC5219YMM"
+		(symbol "Regulator_Linear:MIC5219YM5"
 			(pin_names
 				(offset 0.254)
 			)
@@ -4633,7 +4633,7 @@
 					)
 				)
 			)
-			(property "Value" "MIC5219YMM"
+			(property "Value" "MIC5219YM5"
 				(at 0 5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4644,7 +4644,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
 				(at 0 8.255 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4666,7 +4666,7 @@
 					)
 				)
 			)
-			(property "Description" "500mA low dropout linear regulator, adjustable output, MSOP-8"
+			(property "Description" "500mA low dropout linear regulator, adjustable output, SOT-23-5"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4688,7 +4688,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "MSOP*3x3mm*P0.65mm*"
+			(property "ki_fp_filters" "SOT?23*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4699,7 +4699,7 @@
 					)
 				)
 			)
-			(symbol "MIC5219YMM_0_1"
+			(symbol "MIC5219YM5_0_1"
 				(rectangle
 					(start -5.08 4.445)
 					(end 5.08 -5.08)
@@ -4712,11 +4712,11 @@
 					)
 				)
 			)
-			(symbol "MIC5219YMM_1_1"
-				(pin input line
-					(at -7.62 0 0)
+			(symbol "MIC5219YM5_1_1"
+				(pin power_in line
+					(at -7.62 2.54 0)
 					(length 2.54)
-					(name "EN"
+					(name "IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4732,9 +4732,9 @@
 					)
 				)
 				(pin power_in line
-					(at -7.62 2.54 0)
+					(at 0 -7.62 90)
 					(length 2.54)
-					(name "IN"
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4749,10 +4749,10 @@
 						)
 					)
 				)
-				(pin power_out line
-					(at 7.62 2.54 180)
+				(pin input line
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "OUT"
+					(name "EN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4785,10 +4785,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 -7.62 90)
+				(pin power_out line
+					(at 7.62 2.54 180)
 					(length 2.54)
-					(name "GND"
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4796,63 +4796,6 @@
 						)
 					)
 					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -7.62 90)
-					(length 2.54)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -27313,6 +27256,95 @@
 		)
 	)
 	(symbol
+		(lib_id "Regulator_Linear:MIC5219YM5")
+		(at 236.22 116.84 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "85ce7de7-3b02-4ce3-817a-2d584fbacced")
+		(property "Reference" "U4"
+			(at 236.22 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MIC5219YM5"
+			(at 236.22 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 236.22 108.585 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC5219-500mA-Peak-Output-LDO-Regulator-DS20006021A.pdf"
+			(at 236.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "500mA low dropout linear regulator, adjustable output, SOT-23-5"
+			(at 236.22 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3d7a33ed-7462-4bd1-9c9b-3f6554a15c72")
+		)
+		(pin "5"
+			(uuid "5b60d97a-3877-47b1-9ccc-e352b1a1ac23")
+		)
+		(pin "1"
+			(uuid "d38c8371-fefe-430e-b497-e14fc21a0a8f")
+		)
+		(pin "4"
+			(uuid "76424e0f-bd67-4658-b898-ea6461a0fa87")
+		)
+		(pin "3"
+			(uuid "0f3947e4-7ced-4c9b-944b-b2774161810e")
+		)
+		(instances
+			(project "rs-probe"
+				(path "/224768bc-6009-43ba-aa4a-70cbaa15b5a3"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 81.28 50.8 0)
 		(mirror y)
@@ -33501,104 +33533,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:MIC5219YMM")
-		(at 236.22 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f120da90-f253-4001-ac73-d4a9f0acfda2")
-		(property "Reference" "U15"
-			(at 236.22 107.95 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "MIC5219-ADJ"
-			(at 236.22 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_SO:MSOP-8_3x3mm_P0.65mm"
-			(at 236.22 108.585 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/MIC5219-500mA-Peak-Output-LDO-Regulator-DS20006021A.pdf"
-			(at 236.22 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "500mA low dropout linear regulator, adjustable output, MSOP-8"
-			(at 236.22 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "208531b1-95d6-474a-88c8-3a0e552d392b")
-		)
-		(pin "6"
-			(uuid "6de4b785-9954-4891-84b6-0c67c467c000")
-		)
-		(pin "5"
-			(uuid "d0243427-7345-419d-880b-507d4093f6f1")
-		)
-		(pin "4"
-			(uuid "0891f2c4-0f37-495f-b2f7-f41a5d2fb9e8")
-		)
-		(pin "3"
-			(uuid "43967d6c-c62c-4bdf-96b8-4d152d43aec2")
-		)
-		(pin "2"
-			(uuid "7c56dad7-8c10-425e-af55-b44624d1e207")
-		)
-		(pin "1"
-			(uuid "ba208712-2373-4d4e-b5c4-999bfd56d48d")
-		)
-		(pin "8"
-			(uuid "4a59f449-08c8-49b7-a7e6-f76ff660502f")
-		)
-		(instances
-			(project "rs-probe"
-				(path "/224768bc-6009-43ba-aa4a-70cbaa15b5a3"
-					(reference "U15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Switch:SW_Push")
 		(at 55.88 153.67 90)
 		(unit 1)
@@ -33631,7 +33565,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_EVQP2"
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_Vertical_Wuerth_434133025816"
 			(at 50.8 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -34872,8 +34806,7 @@
 		(uuid "0dc1602e-06c8-4e07-ba0b-04b2393673d5")
 		(members "31e7492e-1966-4009-bd1f-e8d21929bb95" "4b264b30-a797-49d7-9b6a-8ddbe71dd131"
 			"4bce1ac0-6f8a-4e3f-95f7-91a46bc72c51" "61075b6e-3779-451c-9921-e88a4e8f1bcb"
-			"738e146b-3ffa-4b6d-bbe3-c4cd3fc41df9" "79d8ebda-0018-405b-99ea-117921440340"
-			"b0dc657f-16e0-41bc-8427-3ed00577fd99"
+			"738e146b-3ffa-4b6d-bbe3-c4cd3fc41df9" "b0dc657f-16e0-41bc-8427-3ed00577fd99"
 		)
 	)
 	(group ""
